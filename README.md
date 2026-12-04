@@ -1,4 +1,4 @@
-# Epitope Hunters
+# Epitope Hunters (EPH)
 
 **Measured data first, new antibody designs second.**
 
