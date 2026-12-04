@@ -118,7 +118,7 @@ For CPU tests, install the same dependencies as [CI](.github/workflows/tests.yml
 | [`results/`](results/) | Scores, manifests, reports and compressed evidence archives |
 | [`docs/archive/`](docs/archive/) | Earlier overview and presentation drafts |
 
-[English plain-language explanation](docs/PIPELINE_EXPLAINED_EN.md) · [Russian explanation](docs/PIPELINE_EXPLAINED_RU.md) · [PDF guides](output/pdf/README.md)
+[English plain-language explanation](docs/PIPELINE_EXPLAINED_EN.md) · [PDF guides](output/pdf/README.md)
 
 The plain-language guides and earlier decks are dated research snapshots. The final pitch above is the presentation of record. Historical setup and planning documents record changing assumptions; the result reports and final selection policy take precedence when they differ.
 
