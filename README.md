@@ -131,7 +131,7 @@ Epitope Hunters brought together four teammates with backgrounds in machine lear
 | Almaz Ermilov | Machine learning and engineering design | [almaz.ermilov@gmail.com](mailto:almaz.ermilov@gmail.com) · [LinkedIn](https://www.linkedin.com/in/almazermilov/) · [GitHub](https://github.com/AlmazErmilov) |
 | Dmitri Kuzkin | Software, cloud and DevOps engineering; VFX pipeline infrastructure | [kuzkindmitri@gmail.com](mailto:kuzkindmitri@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kuzkindmitriy/) · [GitHub](https://github.com/ambushhere) |
 | Faiza Iqbal | Biotechnology and biomedical sciences | |
-| Beatrice Pastorino | Biotechnology, bioinformatics and computational biology | [beatricepastorino@hotmail.com](mailto:beatricepastorino@hotmail.com) · [LinkedIn](https://www.linkedin.com/in/beatrice-pastorino-138b371a0/) |
+| Beatrice Pastorino | Biotechnology, bioinformatics and computational biology | [beatricepastorino@hotmail.com](mailto:beatricepastorino@hotmail.com) · [LinkedIn](https://www.linkedin.com/in/beatrice-pastorino-138b371a0/) |· [GitHub] https://github.com/beatpast/ |
 
 ## The hackathon and its partners
 
