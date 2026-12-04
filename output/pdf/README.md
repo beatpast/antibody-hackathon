@@ -2,7 +2,6 @@
 
 The two four-page guides explain the generation and evaluation slides, the measured and synthetic datasets, current limitations and terminology. Both include diagrams, speaking notes and links to the underlying evidence. They describe a research snapshot on 14 November 2026, not laboratory validation.
 
-- [Russian PDF](her2-pipeline-explained-ru.pdf), [Markdown source](../../docs/PIPELINE_EXPLAINED_RU.md)
 - [English PDF](her2-pipeline-explained-en.pdf), [Markdown source](../../docs/PIPELINE_EXPLAINED_EN.md)
 - [Two-slide presentation](../pipeline-draft/README.md)
 
