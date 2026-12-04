@@ -18,6 +18,10 @@ The two supplied datasets gave us both evidence and a design boundary. FACS prov
 
 The highlighted window sits within one of the six CDR loops at an antigen-binding site. The drawing is schematic.
 
+Here a sketch of the primary structure of window frame:
+<img width="3908" height="1804" alt="image" src="https://github.com/user-attachments/assets/1ea416c4-b02c-4550-b51a-9ea986a2e129" />
+
+
 For de novo, we used the supplied Apheris RFD4-Proteina workflow and its antibody/HER2 checkpoints to explore new heavy/light chain pairs. It was a relevant, available generator for the challenge. We did not establish that it was the largest or universally best model. Our [training-data inspection](docs/research/rfd4-training-data.md) examined public metadata, not the exact undisclosed training set of the Apheris HER2 fine-tune.
 
 **The result is a reasoned queue of experiments.** All 30 rows passed the installed abguard build. No new candidate has measured affinity, epitope competition or thermal improvement in the evidence preserved here. Submission receipt and organizer acceptance are not recorded.
