@@ -8,11 +8,9 @@ Our AI × Antibodies hackathon project explores two routes to HER2 binders: chan
 
 ## Why we took this approach
 
-Our pitch opened with a joke about our starting point:
+> Breast cancer is a condition of disease, we are working on a solution and on some sequences to optimize the binding to the receptor.
 
-> Our first literature review taught us that breast cancer is bad. That was about it. (More usefully, it showed us what to focus on: binding affinity, epitope preservation and thermal stability, with ipTM as a structural-confidence check.)
-
-We came to the challenge with more experience in software and machine learning than in antibody biology. Literature review made the limits clear: a plausible structure or a confident model score does not establish a better antibody. With expensive laboratory experiments and few available slots, we chose to ground our optimization decisions in existing measurements.
+We are a mixed team of bioinformaticians and engineers from different places in the world, see below for more detailed info about us. Literature review made the limits clear: a plausible structure or a confident model score does not establish a better antibody. With expensive laboratory experiments and few available slots, we chose to ground our optimization decisions in existing measurements.
 
 The two supplied datasets gave us both evidence and a design boundary. FACS provided screening labels for a large library of trastuzumab variants. SPR provided quantitative binding measurements for a smaller set. We followed that experimental setup: keep the known antibody framework and vary the same ten-residue window within CDRH3. This made our learning problem narrower and our assumptions easier to test. It is why we spent more time on optimization.
 
